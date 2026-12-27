@@ -1,4 +1,5 @@
-Run 2026-12-26T08:52:57Z · stored days: 333 · backfill: 0
-copper 2026-12-26: ₹1106.8/kg
-aluminium 2026-12-26: ₹248/kg
+Run 2026-12-27T09:08:54Z · stored days: 334 · backfill: 0
+copper: unchanged (holiday?), skipped.
+aluminium: unchanged (holiday?), skipped.
+No new prices today.
 Saved data/prices.json: copper 334 days, aluminium 332 days.
